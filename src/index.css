@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #20242d;
+  background: #f6f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background-image:
+    radial-gradient(ellipse at 12% 0%, rgba(216, 213, 255, 0.48), transparent 34rem),
+    radial-gradient(ellipse at 100% 38%, rgba(221, 241, 238, 0.5), transparent 30rem);
+}
+
+button,
+input {
+  font: inherit;
+}
